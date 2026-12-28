@@ -35,5 +35,9 @@ https://github.com/alexbieber/Bug_Bounty_writeups
 
 https://github.com/Cyber-note/Full-Bug-Bounty-Hunting-Methodology-2026
 
+# Checklist:
+
+https://hariprasaanth.notion.site/WEB-APPLICATION-PENTESTING-CHECKLIST-0f02d8074b9d4af7b12b8da2d46ac998
+
 
 
